@@ -28,6 +28,7 @@ The goal of this repository is to make emerging agent-based geospatial systems e
 | Resource | Description | Organization / Project | Focus | Access |
 |---|---|---|---|---|
 | [QGIS MCP Plugin](https://plugins.qgis.org/plugins/qgis_mcp_plugin/) | QGIS plugin enabling Model Context Protocol-based integration between AI systems and QGIS workflows. | Community project | QGIS / AI agent integration | Open source |
+| [NVIDIA GeoNeMo](https://github.com/NVIDIA/GeoNeMo) | Toolkit for turning general-purpose AI agents into geospatial agents using geospatial skills, knowledge, MCP tools, model and sensor packs, and GPU-accelerated workflows. | NVIDIA | Geospatial agents / MCP / geospatial intelligence | Open source |
 
 ---
 
